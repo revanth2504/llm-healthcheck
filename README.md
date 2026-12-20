@@ -24,7 +24,7 @@ The full harness, the predictions recorded before the main run, and every raw re
 ## Install
 
 ```bash
-pip install .            # from a clone; Python 3.9+, no dependencies
+pip install .            # from a clone; Python 3.10+, no dependencies
 ```
 
 ## Quick start
