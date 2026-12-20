@@ -1,5 +1,7 @@
 # llm-healthcheck
 
+[![PyPI](https://img.shields.io/pypi/v/llm-healthcheck)](https://pypi.org/project/llm-healthcheck/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25465191.svg)](https://doi.org/10.5281/zenodo.25465191)
+
 **Health checks that read the answer.** A small, dependency-free tool that tells you whether a self-hosted LLM service is actually *working*, not just running.
 
 Container and port checks miss most of the ways an LLM service fails. A replica comes back with a different model. The embedding model is swapped for one with the same dimension but a different vector space. A configuration change shrinks the context window. In every case the service returns HTTP 200, and the usual checks stay green.
@@ -24,7 +26,7 @@ The full harness, the predictions recorded before the main run, and every raw re
 ## Install
 
 ```bash
-pip install .            # from a clone; Python 3.10+, no dependencies
+pip install llm-healthcheck     # Python 3.10+, no dependencies
 ```
 
 ## Quick start
