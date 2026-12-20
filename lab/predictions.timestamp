@@ -1,0 +1,5 @@
+Sun Dec 20 13:05:15 CST 2026
+54f3fd92c0158d17d0a3f41117811bddef8ab097f2aca0a08cf8b220c9e3d8a8  predictions.csv
+Sun Dec 20 13:13:06 CST 2026
+e64ade6b3668a16010caf3e93a3d37f81dc93b7561a66b71940e125b12541235  predictions-extended.csv
+Extended check and random routing were added after the pilot (results/pilot.jsonl).

@@ -1,0 +1,3 @@
+fault,extended
+all faults,1
+none,0 (exact-answer comparison may raise some false alarms)

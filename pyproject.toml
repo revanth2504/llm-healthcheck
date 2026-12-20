@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-healthcheck"
+version = "0.1.0"
+description = "Health checks that read the answer: detect wrong models, degraded answers and silent failures in self-hosted LLM services."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Revanth Reddy Bairi"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["llm", "health check", "monitoring", "self-hosted", "inference", "fault injection", "observability"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: System :: Monitoring"]
+
+[project.scripts]
+llm-healthcheck = "llm_healthcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

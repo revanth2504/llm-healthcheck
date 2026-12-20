@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it."
+title: "llm-healthcheck: health checks that read the answer, for self-hosted LLM services"
+authors:
+  - family-names: Bairi
+    given-names: Revanth Reddy
+version: 0.1.0
+license: MIT
+preferred-citation:
+  type: article
+  title: "Which Checks Catch Which Failures? A Fault-Injection Study of Health Checking for a Self-Hosted LLM Service"
+  authors:
+    - family-names: Bairi
+      given-names: Revanth Reddy
+  year: 2027
+  notes: "Under review"
